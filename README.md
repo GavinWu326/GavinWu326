@@ -1,4 +1,4 @@
-### Gavin Wu
+### Yanghao Wu
 
 AI Engineer at Zand. I build production AI systems for a regulated digital bank — spanning AI-native corporate banking, agentic KYC/KYB and compliance onboarding, risk assessment, and support automation, along with the gateways and agent catalog underneath.
 
